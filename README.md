@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## Product docs
+
+- [Product requirements](docs/product_requirements.md)
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
